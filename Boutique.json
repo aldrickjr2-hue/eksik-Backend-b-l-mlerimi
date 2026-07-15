@@ -1,0 +1,14 @@
+[
+  { "name": "Legumes", "price": 10, "quantity": 0 },
+  { "name": "Viande", "price": 20, "quantity": 0 },
+  { "name": "Poulet", "price": 15, "quantity": 0 },
+  { "name": "Poissons", "price": 25, "quantity": 0 },
+  { "name": "Soda", "price": 5, "quantity": 0 },
+  { "name": "Eau", "price": 2, "quantity": 0 },
+  { "name": "Robes", "price": 20, "quantity": 0 },
+  { "name": "Chemises", "price": 15, "quantity": 0 },
+  { "name": "Chaussures", "price": 25, "quantity": 0 },
+  { "name": "Jupes", "price": 5, "quantity": 0 },
+  { "name": "Casquettes", "price": 3, "quantity": 0 },
+  { "name": "Manteaux", "price": 50, "quantity": 0 }
+]
